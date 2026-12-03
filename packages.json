@@ -113,6 +113,20 @@
 
 
     {
+        "package": "psychotools",
+        "url": "https://codeberg.org/zeileis/psychotools"
+    },
+    {
+        "package": "psychomix",
+        "url": "https://codeberg.org/zeileis/psychomix"
+    },
+    {
+        "package": "psychotree",
+        "url": "https://codeberg.org/zeileis/psychotree"
+    },
+
+
+    {
         "package": "chaid",
         "url": "https://codeberg.org/zeileis/chaid"
     },
@@ -151,10 +165,6 @@
     {
         "package": "jss",
         "url": "https://codeberg.org/zeileis/jss"
-    },
-    {
-        "package": "psychotree",
-        "url": "https://codeberg.org/zeileis/psychotree"
     },
     {
         "package": "sandwich",
