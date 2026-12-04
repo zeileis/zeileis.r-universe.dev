@@ -110,6 +110,10 @@
         "package": "tth",
         "url": "https://codeberg.org/zeileis/tth"
     },
+    {
+        "package": "exams2ilias",
+        "url": "https://github.com/mchlbckr/exams2ilias"
+    },
 
 
     {
